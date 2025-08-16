@@ -1,0 +1,19 @@
+                                                                    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Background Image Example</title>
+  <style>
+    body {
+      background-image: url('1.jpg'); /* Replace with your image path */
+      background-size: cover;                 /* Scale image to cover the entire background */
+      background-position: center;            /* Center the image */
+      background-repeat: no-repeat;           /* Don't repeat the image */
+      height: 100vh;                          /* Full viewport height */
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+</body>
+</html>

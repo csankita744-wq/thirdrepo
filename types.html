@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css types</title>
+    <style>
+        h1{
+            color:darkblue;
+            text-align: center;
+            
+        }
+        .carousel{
+            position:relative;
+            width: 200px;
+            height: 100px;
+            margin: auto;
+        }
+        .box{
+            width: 200px;
+            height: 100px;
+            background-color: blueviolet;
+            padding: 10;
+        }
+        .active{
+            opacity: 1;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>css Example</h1>
+    <div class="box">styled with internal css</div>
+    <h2>external link</h2>
+    <div class="external-box">styled with external css</div>
+        <div class="second-box">styled with external css</div>
+        <script>
+        const slides=
+        document.querySelectorAll('.carousal>div');
+        let index=0;
+        setInterval(() => {
+          slides.forEach(slide=>
+            slide.classList.remove('active'));
+            index=(index+1)%
+            slides.lenth;
+            slides[index].classList.add('active');
+        },3000);
+        </script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+
+.second-box{
+    width: 200px;
+    height: 100px;
+    background-color: brown;
+    padding: 20px;
+    margin-top: 10px;
+    border: 2px solid red;
+}

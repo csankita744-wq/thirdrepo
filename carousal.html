@@ -1,0 +1,32 @@
+<!-- <!DOCTYPE html> -->
+<!-- <html lang="en"> -->
+<!-- <head> -->
+    <!-- <meta charset="UTF-8"> -->
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <!-- <title>carousal image</title> -->
+    <!-- <style> -->
+        <html>
+            <head>
+                <style>
+        .carousel{
+            display:flex;
+            overflow-x:auto ;
+            scroll-snap-type: x mandatory;
+            width: 300px;
+        }
+        .carousel image{
+            width: 300px;
+            height:200px;
+            scroll-snap-align:start;
+            flex-shrink: 0;
+        }
+    </style>
+    </head>
+<body>
+    <div class="carousel">
+        <image src="e.png">
+        <image src="2.png">
+        <image scr="3.png">
+    </div>
+</body>
+</html>
